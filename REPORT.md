@@ -5,15 +5,6 @@
 
 Uncertain items are awaiting review in PR #96.
 
-## New this run
-
-- [Diffusion of Mass Education](https://doi.org/10.1093/oxfordhb/9780197570685.013.19) (paper, uses)
-- [Contributions towards a positive epidemiology of compassion: Exploring the transmission dynamics of acts of microkindness](https://doi.org/10.5502/ijw.v16i2.5521) (paper, uses)
-- [Disentangling social contagion from prior similarity in time-ordered behaviour sequences](https://doi.org/10.1093/jrsssa/qnag069) (paper, uses)
-- [Implementing a primary-tertiary shared care model for enhancing cascade testing for familial hypercholesterolaemia: an effectiveness–implementation hybrid type III pre–post study](https://doi.org/10.1186/s43058-026-00988-x) (paper, uses)
-- [stocnet/infernet](https://github.com/stocnet/infernet) (repo, uses)
-- [Smoking Diffusion through Networks of Diverse, Urban American Adolescents over the High School Period](https://doi.org/10.1177/0022146519870521) (paper, uses)
-
 ## Papers that use it without citing it
 
 - [Network Influences on Behavior: A Summary of Tom Valente’s Keynote Address at Sunbelt XXXV: The Annual Meeting of the International Network for Social Network Analysis](https://doi.org/10.21307/connections-2016-052) — Stephanie R. Dyal  
