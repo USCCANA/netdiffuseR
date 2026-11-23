@@ -1,9 +1,19 @@
 # Who uses netdiffuseR
 
 - Repositories / packages: **33**
-- Papers: **93** (7 appear not to cite the package)
+- Papers: **100** (7 appear not to cite the package)
 
 Uncertain items are awaiting review in PR #96.
+
+## New this run
+
+- [Network Interventions: Engaging Social Networks to Accelerate Diffusion, Improve Performance, and Speed Organizational Change](https://doi.org/10.4324/9781003646754) (paper, uses)
+- [EpidemIQs: Prompt-to-Paper LLM Agents for Epidemic Modeling and Analysis](https://doi.org/10.1109/tai.2026.3666830) (paper, uses)
+- [Figure 5 t-SNE visualisation of labelled data](https://doi.org/10.25403/upresearchdata.31348177) (paper, uses)
+- [Professional networks and the diffusion of clinical guidelines in opioid prescribing](https://doi.org/10.48550/arxiv.2606.22254) (paper, uses)
+- [On the Asymptotic Convergence of Subgraph Generated Models](https://doi.org/10.1109/tnse.2025.3598991) (paper, uses)
+- [SUSTAINABILITY TRANSITIONS: Multi-scale modelling of renewable energy technologies diffusion and urban resilience under a network approach in the Swiss Alps and in the South Region of France.](https://doi.org/10.13140/rg.2.2.24890.52169/1) (paper, uses)
+- [Innovation Diffusion in Large, Heterogeneous Populations: A Group-Level Network Approach](https://doi.org/10.26034/cm.sjs.2026.6108) (paper, uses)
 
 ## Papers that use it without citing it
 
