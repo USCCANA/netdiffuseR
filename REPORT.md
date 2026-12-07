@@ -5,14 +5,6 @@
 
 Uncertain items are awaiting review in PR #96.
 
-## New this run
-
-- [aoliveram/Networks-Decide-for-Us](https://github.com/aoliveram/Networks-Decide-for-Us) (repo, uses)
-- [Antecedents and Consequences of Negative Relationships for Muslim Youth in Germany](https://doi.org/10.15168/11572_447870) (paper, uses)
-- [Social Networks and Cervical Cancer Screening Adherence Among Sexual Minority and Heterosexual Adults with a Cervix](https://doi.org/10.1177/23258292261509183) (paper, uses)
-- [stocnet/netrics](https://github.com/stocnet/netrics) (repo, uses)
-- [Social contagion mechanisms inference on temporal networks from local and global views](https://doi.org/10.60644/2596) (paper, uses)
-
 ## Papers that use it without citing it
 
 - [Network Influences on Behavior: A Summary of Tom Valente’s Keynote Address at Sunbelt XXXV: The Annual Meeting of the International Network for Social Network Analysis](https://doi.org/10.21307/connections-2016-052) — Stephanie R. Dyal  
